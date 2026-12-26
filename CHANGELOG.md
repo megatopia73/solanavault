@@ -25,6 +25,7 @@ No version has been tagged yet. SolanaVault is a prototype: the compression path
 
 ### Fixed
 
+- Correct dashboard message rates after idle intervals (#55).
 - Stake accounting in `vault-core` economics (#37).
 - A deadlock in `PerformanceTracker::get_latency_stats`.
 - `blockchain-compression` is resolved via git instead of a broken absolute path.
